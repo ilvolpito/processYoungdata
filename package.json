@@ -1,0 +1,37 @@
+{
+  "name": "processflow-manager",
+  "version": "1.0.0",
+  "description": "Gestionnaire moderne de flux de processus avec Vue 3 et Vite",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs,.ts,.tsx,.cts,.mts --fix --ignore-path .gitignore"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.55.0",
+    "@vueuse/core": "^10.7.0",
+    "pinia": "^2.1.0",
+    "vue": "^3.4.0",
+    "vue-router": "^4.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "@vue/eslint-config-prettier": "^9.0.0",
+    "eslint": "^8.56.0",
+    "eslint-plugin-vue": "^9.19.0",
+    "prettier": "^3.1.0",
+    "terser": "^5.43.1",
+    "vite": "^5.0.0"
+  },
+  "keywords": [
+    "vue",
+    "process",
+    "workflow",
+    "management",
+    "pwa"
+  ],
+  "author": "Votre nom",
+  "license": "MIT"
+}
